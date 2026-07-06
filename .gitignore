@@ -14,3 +14,6 @@ env/
 # Archivos de sistema
 .DS_Store
 Thumbs.db
+
+# Requisitos de Python
+requirements.txt
