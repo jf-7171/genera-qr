@@ -51,8 +51,7 @@ class GeneraQRApp:
         
         self.code_text = tk.Text(left_container, wrap="word", font=("Consolas", 11), bg="#f8f9fa", relief="flat")
         self.code_text.pack(fill=BOTH, expand=True)
-        self.code_text.insert("1.0", 'QR wifi\n    nombre "Red_Vecinal"\n    password "vecinos2026"\n    seguridad "WPA"\n    guardar "qr_wifi.png"\nFIN_QR')
-
+        
         # Lado Derecho: Vista Previa del QR
         right_container = ttk.Frame(main_frame, padding=10, bootstyle="secondary border")
         right_container.pack(side=RIGHT, fill=BOTH, expand=True, padx=(5, 0))
