@@ -1,0 +1,16 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de salida generados por el programa (los QRs)
+output/
+*.png
+
+# Archivos de entorno virtual (por si acaso usas uno después)
+venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
