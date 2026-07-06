@@ -1,0 +1,5 @@
+QR wifi
+    nombre "Red_Vecinal"
+    password "vecinos2026"
+    seguridad "WPA2"
+    guardar "qr_wifi.png"

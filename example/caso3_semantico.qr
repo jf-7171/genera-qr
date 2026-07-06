@@ -1,0 +1,5 @@
+QR wifi
+    nombre "Red_Vecinal"
+    seguridad "WPA2"
+    guardar "qr_wifi.png"
+FIN_QR

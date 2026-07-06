@@ -1,0 +1,4 @@
+QR email
+    email "soporte@juntavecinal.org"
+    guardar "qr_soporte.png"
+FIN_QR

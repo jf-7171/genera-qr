@@ -1,0 +1,4 @@
+QR url
+    direccion "https://juntavecinal.org/noticias"
+    guardar "qr_noticias.png"
+FIN_QR

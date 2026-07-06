@@ -1,0 +1,6 @@
+QR contacto
+    nombre "Juan Pérez"
+    telefono "+59171234567"
+    email "juan@vecinal.org"
+    guardar "qr_juan.png"
+FIN_QR
