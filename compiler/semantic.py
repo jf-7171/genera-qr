@@ -66,8 +66,8 @@ class SemanticAnalyzer:
         if name == 'telefono' and not value.startswith('+'):
             return f"El teléfono '{value}' debe comenzar con '+' (ej. +591...)."
             
-        if name == 'seguridad' and value not in ['WPA', 'WEP', 'nopass']:
-            return f"Seguridad '{value}' no válida. Debe ser WPA, WEP o nopass."
+        if name == 'seguridad' and value not in ['WPA', 'WPA2', 'WEP', 'nopass']:
+            return f"Seguridad '{value}' no válida. Debe ser WPA, WPA2, WEP o nopass."
             
         if name == 'oculto' and value not in ['si', 'no']:
             return f"Oculto '{value}' no válido. Debe ser 'si' o 'no'."
@@ -87,7 +87,7 @@ if __name__ == "__main__":
     QR wifi
         nombre "Red_Vecinal"
         password "vecinos2026"
-        seguridad "WPA"
+        seguridad "WPA2"
         guardar "qr_wifi.png"
     FIN_QR
     

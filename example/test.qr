@@ -1,0 +1,6 @@
+QR wifi
+    nombre "Red_Vecinal_5G"
+    password "contrasena_segura"
+    seguridad "WPA"
+    guardar "qr_wpa2.png"
+FIN_QR
