@@ -1,5 +1,0 @@
-QR sms
-    telefono "+59171234567"
-    mensaje "Hola, necesito información sobre la junta vecinal"
-    guardar "qr_sms.png"
-FIN_QR
