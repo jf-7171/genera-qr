@@ -85,26 +85,3 @@ class Lexer:
                 
         return self.tokens, self.errors
 
-# ===== PRUEBA RÁPIDA =====
-if __name__ == "__main__":
-    codigo_prueba = """
-    QR wifi
-        nombre "Red_Vecinal"
-        password "vecinos2026"
-        guardar "qr_wifi.png"
-    FIN_QR
-    """
-    
-    lexer = Lexer(codigo_prueba)
-    tokens, errores = lexer.tokenize()
-    
-    print("--- TOKENS GENERADOS ---")
-    for token in tokens:
-        print(token)
-        
-    if errores:
-        print("\n--- ERRORES ---")
-        for error in errores:
-            print(error)
-    else:
-        print("\n✅ Análisis léxico exitoso, sin errores.")

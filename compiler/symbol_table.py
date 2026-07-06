@@ -140,28 +140,4 @@ class SymbolTable:
 
 
 
-        # ===== PRUEBA RÁPIDA =====
-if __name__ == "__main__":
-    tabla = SymbolTable()
-    
-    # Agregar QR wifi
-    qr1 = tabla.add_qr('wifi')
-    tabla.add_parameter(qr1, 'nombre', 'Red_Vecinal')
-    tabla.add_parameter(qr1, 'password', 'vecinos2026')
-    tabla.set_filename(qr1, 'qr_wifi.png')
-    
-    # Agregar QR contacto
-    qr2 = tabla.add_qr('contacto')         
-    tabla.add_parameter(qr2, 'nombre', 'Presidente Juan')
-    tabla.add_parameter(qr2, 'telefono', '+59171234567')
-    tabla.set_filename(qr2, 'qr_contacto.png')
-    
-    # Validar
-    valido, msg = tabla.validate_required_params(qr1)
-    print(f"QR1 válido: {valido} - {msg}")
-    
-    valido, msg = tabla.validate_required_params(qr2)
-    print(f"QR2 válido: {valido} - {msg}")
-    
-    # Mostrar tabla
-    print(tabla)
+ 
